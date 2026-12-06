@@ -1,0 +1,66 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 20px 40px;
+  color: white;
+  background-color: rgb(28, 25, 25);
+}
+
+header {
+  padding-bottom: 20px;
+  border-bottom: 1px solid #444;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2rem;
+}
+
+main {
+  display: flex;
+  align-items: flex-start; /* Aligns top edges of Form and Expenses */
+  gap: 80px;               /* Clean spacing between the two columns */
+  padding-top: 30px;
+  font-size: 1.1rem;
+}
+
+form {
+  flex: 1;                 /* Takes up 1 equal share of width */
+  max-width: 350px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;  /* Stacks label neatly on top of input */
+  margin-bottom: 15px;
+}
+
+label {
+  margin-bottom: 5px;
+}
+
+input, select, button {
+  padding: 8px;
+  font-size: 1rem;
+}
+
+.expense-list {
+  flex: 2;                 /* Gives the table twice as much space as the form */
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+th, td {
+  padding: 10px;
+  border-bottom: 1px solid #444;
+}
+
+.summary {
+  margin-top: 40px;
+  padding-top: 20px;
+  border-top: 1px solid #444;
+}
