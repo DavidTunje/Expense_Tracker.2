@@ -9,22 +9,29 @@
   </head>
   <body>
     <header>
-      <h1>Expense Tracker</h1>
-      <p>Track where your money goes.</p>
+      <div class="header">
+        <div class="head">
+          <h1>Expense Tracker</h1>
+          <p>Track where your money goes.</p>
+        </div>
+        <div class="head">
+          <form class="earnings">
+          <input type="text" id="earnings" placeholder="Add total earnings in ksh..." required>
+          <button type="submit">Submit</button>
+
+           <p>Earnings: <span id="earnings">0</span></p>
+      </form>
+        </div>
+      </div>
     </header>
 
     <main>
-      <form action="">
+      <form>
         <h2>Add Expense</h2>
         
         <div class="form-group">
           <label for="title">Title:</label>
           <input type="text" id="title" name="title" required>
-        </div>
-
-        <div class="form-group">
-          <label for="amount">Amount (KSh):</label>
-          <input type="number" id="amount" name="amount" min="0" required>
         </div>
 
         <div class="form-group">
@@ -36,49 +43,34 @@
           </select>
         </div>
 
+        <div class="form-group">
+          <label for="amount">Amount (KSh):</label>
+          <input type="number" id="amount" name="amount" min="0" required>
+        </div>
+
         <button type="submit">Add Expense</button>
       </form>
 
-      <section class="expense-list">
-        <h2>Expenses</h2>
-        <table>
-          <thead>
-            <tr>
-              <th>Title</th>
-              <th>Amount (KSh)</th>
-              <th>Category</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td>Lunch</td>
-              <td>350</td>
-              <td>Food</td>
-            </tr>
-            <tr>
-              <td>Matatu Fare</td>
-              <td>100</td>
-              <td>Transport</td>
-            </tr>
-            <tr>
-              <td>Data Bundles</td>
-              <td>250</td>
-              <td>Internet</td>
-            </tr>
-            <tr>
-              <td>Snacks</td>
-              <td>125</td>
-              <td>Food</td>
-            </tr>
-          </tbody>
-        </table>
-      </section>
-    </main>
+    <section class="expense-list">
+      <h2>Expenses</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Title</th>
+            <th>Category</th>
+            <th>Amount (KSh)</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </section>
+  </main>
 
     <section class="summary">
       <h2>Summary</h2>
-      <p>Total Expenses: KSh 825</p>
-      <p>Average Expense: KSh 206.25</p>
+      <P>Total Expenses: <span id="total-expenses">0</span></P>
+      <P>Number of Expenses: <span id="number-of-expenses">0</span></P>
+      <P>Average Expenses: <span id="average-expenses">0</span></P>
     </section>
   </body>
 </html>

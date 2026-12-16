@@ -6,12 +6,28 @@ body {
   background-color: rgb(28, 25, 25);
 }
 
-header {
+.header {
   padding-bottom: 20px;
   border-bottom: 1px solid #444;
+  display: flex;
+  align-items: flex-start; 
+  gap: 600px;              
+  padding-top: 10px;
+  font-size: 1.1rem;
 }
 
-header h1 {
+.earnings{
+  margin-top: 50px;
+  flex-shrink: 0;
+  flex-grow: 1;
+}
+
+
+.head{
+  flex: 2;
+}
+
+.header h1 {
   margin: 0;
   font-size: 2rem;
 }
@@ -27,6 +43,7 @@ main {
 form {
   flex: 1;                 /* Takes up 1 equal share of width */
   max-width: 350px;
+  flex-shrink: 0;
 }
 
 .form-group {
@@ -46,6 +63,7 @@ input, select, button {
 
 .expense-list {
   flex: 2;                 /* Gives the table twice as much space as the form */
+  flex-shrink: 0;
 }
 
 table {
@@ -64,3 +82,4 @@ th, td {
   padding-top: 20px;
   border-top: 1px solid #444;
 }
+
